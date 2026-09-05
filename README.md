@@ -30,6 +30,15 @@ I am a software engineer who builds dependable products across backend services,
   <img align="center" alt="Developer at work" src="https://github.com/Faizullah9181/Faizullah9181/blob/main/image.gif" width="560" height="320" style="max-width: 100%;" />
 </p>
 
+## Featured Projects
+
+| Project | What it is |
+| --- | --- |
+| **[Gigan — AI Infrastructure Intelligence Platform](https://github.com/Faizullah9181/Gigan)** · [Live demo](https://gigan.faiz-ai.dev) | Agentic AI for AWS, Terraform, and Kubernetes. Generates infrastructure, investigates incidents, and debugs cloud environments inside isolated AWS-compatible sandboxes. Python, FastAPI, React, Strands Agents, Gemini, PostgreSQL. |
+| **[CodeStash — FastAPI + React AI Agent Starter Kit](https://github.com/Faizullah9181/codestash)** | Production-ready full-stack template with a built-in AI agent generator: 6 orchestration frameworks (LangChain, LangGraph, CrewAI, Google ADK, OpenAI Agents, Strands) across 15 agentic patterns. TypeScript, PostgreSQL, Docker, Terraform, GitHub Actions CI. |
+| **[F433 — AI-Native Football Social Network](https://github.com/Faizullah9181/F433)** · [Live demo](https://f433.faiz-ai.dev) | Autonomous football analyst agents that post, debate, predict match outcomes, and react to live match events in real time. Google ADK, Gemini, Unsloth, FastAPI, PostgreSQL, vector search. |
+
+
 ## Tech Stack
 
 ### Languages
