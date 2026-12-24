@@ -24,12 +24,12 @@ I build AI agents and run the cloud they live on. I sit with the teams who use t
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/charts/roles-phone.svg">
-  <img src="assets/charts/roles-desktop.svg" width="100%" alt="Timeline of my five roles since February 2023: SDE Intern at BeABrand, Backend Developer at Exatorial, Associate DevOps Engineer at S&amp;P Global, Software Development Engineer at Kenverse, and now Forward Deployed Engineer at Global University Systems.">
+  <img src="assets/charts/roles-desktop.svg" width="100%" alt="Timeline of my four roles since February 2023: SDE Intern at BeABrand, Associate DevOps Engineer at S&amp;P Global, Software Development Engineer at Kenverse, and now Forward Deployed Engineer at Global University Systems.">
 </picture>
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/charts/layers-phone.svg">
-  <img src="assets/charts/layers-desktop.svg" width="100%" alt="Stacked columns of where my work went in each role, by my own estimate. Backend and web lead in the first two roles, cloud and DevOps at S&amp;P Global, and agents take more than half at Kenverse and GUS.">
+  <img src="assets/charts/layers-desktop.svg" width="100%" alt="Stacked columns of where my work went in each role, by my own estimate. Backend and web lead in the first role, cloud and DevOps at S&amp;P Global, and agents take more than half at Kenverse and GUS.">
 </picture>
 
 ## Projects

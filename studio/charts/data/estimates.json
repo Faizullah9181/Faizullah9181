@@ -64,20 +64,6 @@
     "share": 5
    }
   ],
-  "Exatorial": [
-   {
-    "layer": "App",
-    "share": 60
-   },
-   {
-    "layer": "Data",
-    "share": 20
-   },
-   {
-    "layer": "Cloud",
-    "share": 20
-   }
-  ],
   "BeABrand": [
    {
     "layer": "App",
