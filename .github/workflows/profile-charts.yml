@@ -21,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: main   # the newest page, even if this run waited behind another
           token: ${{ secrets.PROFILE_TOKEN }}   # used to push the result
       - run: python3 studio/charts/refresh.py
         env:
