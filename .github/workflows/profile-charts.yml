@@ -1,0 +1,35 @@
+name: Profile charts
+on:
+  schedule:
+    - cron: "23 2 * * *"      # every day, 02:23 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "studio/charts/**"
+      # A push made with a personal token starts workflows, so leave out the
+      # two files this job writes itself. Otherwise it would start itself forever.
+      - "!studio/charts/data/github.json"
+      - "!studio/charts/data/commits.json"
+permissions:
+  contents: read
+concurrency: profile-charts
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.PROFILE_TOKEN }}   # used to push the result
+      - run: python3 studio/charts/refresh.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit, only if something changed
+        run: |
+          git add README.md assets/charts studio/charts/data/github.json studio/charts/data/commits.json
+          git diff --cached --quiet && exit 0
+          git config user.name "Faizullah"
+          git config user.email "77627911+Faizullah9181@users.noreply.github.com"
+          git commit -m "Refresh profile charts"
+          git pull --rebase && git push

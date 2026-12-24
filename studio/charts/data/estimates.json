@@ -1,0 +1,96 @@
+{
+ "note": "My own estimate of where the work went in each role, in percent. Edited by hand. Each role must add up to 100. label is a name used for that role only.",
+ "roles": {
+  "GUS": [
+   {
+    "layer": "Agents",
+    "share": 60
+   },
+   {
+    "layer": "App",
+    "share": 25
+   },
+   {
+    "layer": "Data",
+    "share": 5
+   },
+   {
+    "layer": "Cloud",
+    "share": 5
+   },
+   {
+    "layer": "Delivery",
+    "share": 5
+   }
+  ],
+  "Kenverse": [
+   {
+    "layer": "Agents",
+    "share": 55
+   },
+   {
+    "layer": "Data",
+    "share": 15
+   },
+   {
+    "layer": "Cloud",
+    "share": 15
+   },
+   {
+    "layer": "App",
+    "share": 10
+   },
+   {
+    "layer": "Delivery",
+    "share": 5
+   }
+  ],
+  "S&P Global": [
+   {
+    "layer": "Cloud",
+    "share": 80,
+    "label": "Cloud, DevOps"
+   },
+   {
+    "layer": "Data",
+    "share": 10
+   },
+   {
+    "layer": "App",
+    "share": 5
+   },
+   {
+    "layer": "Agents",
+    "share": 5
+   }
+  ],
+  "Exatorial": [
+   {
+    "layer": "App",
+    "share": 60
+   },
+   {
+    "layer": "Data",
+    "share": 20
+   },
+   {
+    "layer": "Cloud",
+    "share": 20
+   }
+  ],
+  "BeABrand": [
+   {
+    "layer": "App",
+    "share": 65
+   },
+   {
+    "layer": "Data",
+    "share": 25
+   },
+   {
+    "layer": "Cloud",
+    "share": 10
+   }
+  ]
+ }
+}

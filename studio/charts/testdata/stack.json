@@ -1,0 +1,147 @@
+[
+ {
+  "name": "Agents",
+  "layer": "Agents",
+  "tools": [
+   "LangGraph",
+   "Google ADK",
+   "MCP",
+   "RAG",
+   "Strands Agents",
+   "LangChain",
+   "Bedrock",
+   "vLLM",
+   "LiteLLM",
+   "Langfuse",
+   "Gemini",
+   "Pipecat",
+   "Jupyter"
+  ]
+ },
+ {
+  "name": "Languages",
+  "layer": "App",
+  "tools": [
+   "Python",
+   "TypeScript",
+   "Go",
+   "SQL",
+   "JavaScript",
+   "Bash",
+   "HCL",
+   "C++"
+  ]
+ },
+ {
+  "name": "Backend",
+  "layer": "App",
+  "tools": [
+   "FastAPI",
+   "Node.js",
+   "gRPC",
+   "SQLAlchemy",
+   "Fastify",
+   "Express",
+   "Django",
+   "Flask",
+   "BullMQ",
+   "Socket.IO",
+   "Prisma",
+   "Sequelize"
+  ]
+ },
+ {
+  "name": "Frontend",
+  "layer": "App",
+  "tools": [
+   "React",
+   "Next.js",
+   "Vite",
+   "Tailwind CSS",
+   "shadcn/ui",
+   "TanStack Query",
+   "Recharts",
+   "visx",
+   "three.js",
+   "HTML5",
+   "CSS3"
+  ]
+ },
+ {
+  "name": "Data",
+  "layer": "Data",
+  "tools": [
+   "PostgreSQL",
+   "Redis",
+   "Kafka",
+   "MongoDB",
+   "DuckDB",
+   "MySQL",
+   "Redshift",
+   "ClickHouse",
+   "Qdrant",
+   "RabbitMQ"
+  ]
+ },
+ {
+  "name": "Cloud",
+  "layer": "Cloud",
+  "tools": [
+   "AWS",
+   "Kubernetes",
+   "Docker",
+   "Terraform",
+   "Google Cloud",
+   "Ansible",
+   "Helm"
+  ],
+  "inside": {
+   "AWS": [
+    "ECS",
+    "Fargate",
+    "EKS",
+    "Lambda",
+    "S3",
+    "RDS",
+    "CloudFormation",
+    "CloudFront",
+    "Glue",
+    "Boto3"
+   ]
+  }
+ },
+ {
+  "name": "Delivery",
+  "layer": "Delivery",
+  "tools": [
+   "GitHub Actions",
+   "GitLab CI",
+   "Argo CD",
+   "Azure DevOps",
+   "Octopus Deploy",
+   "Jenkins",
+   "CodePipeline",
+   "ServiceNow",
+   "Nginx",
+   "Linux",
+   "Git"
+  ]
+ },
+ {
+  "name": "Ops, security",
+  "layer": "Delivery",
+  "tools": [
+   "OpenTelemetry",
+   "Splunk",
+   "CloudWatch",
+   "PagerDuty",
+   "Vault",
+   "CrowdStrike",
+   "Tanium",
+   "Consul",
+   "Elasticsearch",
+   "Logstash",
+   "Kibana"
+  ]
+ }
+]

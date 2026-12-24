@@ -1,0 +1,11 @@
+{
+ "topic": "showcase",
+ "projects": [
+  {"repo": "Gigan", "id": 1268609483, "always": true, "name": "Gigan", "line": "Agents find the fault, fix it, replay it", "about": "Give it a problem or a Terraform project. It builds a safe copy of the cloud, where agents find the fault, fix it and replay it.", "drawing": "gigan"},
+  {"repo": "F433", "id": 1201541701, "always": true, "name": "F433", "line": "AI pundits argue and predict", "about": "A football social network with no human posters. AI analysts post, argue and predict scores.", "drawing": "f433"},
+  {"repo": "iac-visualizer", "id": 1434111884, "always": true, "name": "Kachua", "line": "Infrastructure code, as a map", "about": "Turns Terraform, CloudFormation and Ansible into an architecture diagram you can explore, all in the browser.", "drawing": "kachua"},
+  {"repo": "jev-esketcher", "id": 1383974102, "always": true, "name": "Jev eSketcher", "line": "Pick a part, a model picks the paint", "about": "A painting canvas where a decision model picks the material for each part of a sketch.", "drawing": "esketcher"},
+  {"repo": "codestash", "id": 1219309581, "always": true, "name": "codestash", "line": "Three choices, one working agent", "about": "A FastAPI and React starter kit that writes a working AI agent for the framework you choose.", "drawing": "codestash"},
+  {"repo": "cloudcost-analyzer", "id": 1216277835, "always": true, "name": "CloudCost Analyzer", "line": "Ask what four clouds cost", "about": "Ask in plain English what your AWS, Azure, GCP or DigitalOcean bill is made of.", "drawing": "cloudcost"}
+ ]
+}

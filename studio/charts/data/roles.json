@@ -1,0 +1,37 @@
+[
+ {
+  "name": "GUS",
+  "role": "Forward Deployed Engineer",
+  "company": "Global University Systems",
+  "from": "2026-08",
+  "to": null
+ },
+ {
+  "name": "Kenverse",
+  "role": "Software Development Engineer",
+  "company": "Kenverse",
+  "from": "2025-11",
+  "to": "2026-08"
+ },
+ {
+  "name": "S&P Global",
+  "role": "Associate DevOps Engineer",
+  "company": "S&P Global",
+  "from": "2024-07",
+  "to": "2025-11"
+ },
+ {
+  "name": "BeABrand",
+  "role": "SDE Intern",
+  "company": "BeABrand",
+  "from": "2023-02",
+  "to": "2024-06"
+ },
+ {
+  "name": "Exatorial",
+  "role": "Backend Developer",
+  "company": "Exatorial",
+  "from": "2023-03",
+  "to": "2023-08"
+ }
+]

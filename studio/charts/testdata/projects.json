@@ -1,0 +1,11 @@
+{
+ "topic": "showcase",
+ "projects": [
+  {"repo": "Gigan", "id": 1268609483, "always": true, "name": "Gigan", "line": "Agents find the fault, fix it, replay it", "drawing": "gigan"},
+  {"repo": "F433", "id": 1201541701, "always": true, "name": "F433", "line": "AI pundits argue and predict", "drawing": "f433"},
+  {"repo": "iac-visualizer", "id": 1434111884, "always": true, "name": "Kachua", "line": "Infrastructure code, as a map", "drawing": "kachua"},
+  {"repo": "jev-esketcher", "id": 1383974102, "always": true, "name": "Jev eSketcher", "line": "Pick a part, a model picks the paint", "drawing": "esketcher"},
+  {"repo": "codestash", "id": 1219309581, "always": true, "name": "codestash", "line": "Three choices, one working agent", "drawing": "codestash"},
+  {"repo": "cloudcost-analyzer", "id": 1216277835, "always": true, "name": "CloudCost Analyzer", "line": "Ask what four clouds cost", "drawing": "cloudcost"}
+ ]
+}
